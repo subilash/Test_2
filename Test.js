@@ -1,1 +1,1 @@
-console.log("Welcome to JavaScript programming!");
+console.log("Welcome to JavaScripts programming!");
